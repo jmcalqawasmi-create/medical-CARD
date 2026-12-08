@@ -1,0 +1,6 @@
+{
+  "name": "JMC – المنصة الطبية الأردنية للخصومات",
+  "description": "منصة JMC الطبية الأردنية للخصومات الطبية والاشتراك السنوي (20 ديناراً أردنياً) والبطاقة الإلكترونية برمز QR، مع لوحة تحكم متكاملة للإدارة والعيادات والمواطنين.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
